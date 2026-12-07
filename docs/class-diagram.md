@@ -1,5 +1,7 @@
 # Diagrama de Classes
 
+![Diagrama de Classes](../diagrams/class-diagram.png)
+
 O sistema é composto pelas seguintes classes:
 
 - Utilizador
