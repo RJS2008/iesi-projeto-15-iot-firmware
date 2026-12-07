@@ -1,25 +1,28 @@
 # Inventário de Dispositivos IoT e Firmware
 
-Projeto desenvolvido no âmbito da unidade curricular de Introdução à Engenharia de Sistemas de Informação.
+Projeto desenvolvido no âmbito da unidade curricular de Introdução à Engenharia de Sistemas de Informação (IESI).
 
-## Objetivo
+## Descrição
 
-Desenvolver um sistema de gestão de dispositivos IoT numa organização de saúde, permitindo:
+O sistema tem como objetivo gerir dispositivos IoT numa organização da área da saúde, permitindo o controlo do inventário, localização dos equipamentos, versões de firmware instaladas e histórico de atualizações.
 
-- Registo de dispositivos;
-- Gestão de firmware;
-- Histórico de atualizações;
-- Gestão de localizações;
-- Consultas e relatórios.
+## Funcionalidades
 
-## Tecnologias
+- Registo de dispositivos
+- Gestão de firmware
+- Registo de localizações
+- Histórico de atualizações
+- Consulta de inventário
+- Geração de relatórios
 
-O projeto encontra-se atualmente em fase de análise e modelação.
+## Estrutura do Projeto
 
-## Estrutura
+/docs -> documentação do projeto
 
-- Requisitos
-- Casos de Utilização
-- Diagrama de Classes
-- Modelo Relacional
-- Protótipo
+/diagrams -> diagramas UML
+
+/prototype -> protótipos da interface
+
+## Autor
+
+Rodrigo Silva
