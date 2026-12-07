@@ -19,3 +19,9 @@
 - Consultar Estado dos Dispositivos
 - Consultar Histórico de Atualizações
 - Identificar Dispositivos Desatualizados
+
+# Diagrama de Casos de Utilização
+ 
+![Diagrama de Casos de Utilização](../diagrams/use-case-diagram.png)
+ 
+O diagrama de casos de utilização representa os atores do sistema e as funcionalidades disponíveis para cada um deles.
